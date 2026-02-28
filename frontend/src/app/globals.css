@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-deep: #0a0a0f;
+  --bg-card: #12121a;
+  --accent-primary: #ff6b35;
+  --accent-secondary: #f7c59f;
+  --success: #2dd4bf;
+  --warning: #fbbf24;
+  --danger: #ef4444;
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --border: #27272a;
+}
+
+body {
+  color: var(--text-primary);
+  background: var(--bg-deep);
+  font-family: 'DM Sans', sans-serif;
+}
